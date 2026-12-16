@@ -2,7 +2,7 @@
   "name": "Kuronami Operator",
   "prefix": "KuronamiOperator",
   "weapons": ["Sniper"],
-  "scale": 5,
+  "scale": 3.9,
   "meshScale": [1, 1, 1],
   "rotate": [0, 180, 0],
   "offset": [0, 0.35, 0],
