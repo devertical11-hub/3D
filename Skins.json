@@ -1,0 +1,26 @@
+[
+  {
+    "folder": "GaiaVandal",
+    "prefix": "GaiaVandal",
+    "name": "Gaia Vandal",
+    "weapons": ["Assault Rifle"]
+  },
+  {
+    "folder": "KuronamiOperator",
+    "prefix": "KuronamiOperator",
+    "name": "Kuronami Operator",
+    "weapons": ["Sniper"]
+  },
+  {
+    "folder": "PrimeClassic",
+    "prefix": "PrimeClassic",
+    "name": "Prime Classic",
+    "weapons": ["Handgun"]
+  },
+  {
+    "folder": "ReaverVandal",
+    "prefix": "ReaverVandal",
+    "name": "Reaver Vandal",
+    "weapons": ["Assault Rifle"]
+  }
+]
