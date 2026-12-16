@@ -1,0 +1,10 @@
+{
+  "Name": "Reaver Vandal",
+  "Weapon": "Assault Rifle",
+  "Scale": 3.5,
+  "Rotate": [0, 180, 0],
+  "Offset": [0, 0, 0],
+  "HideRest": true,
+  "BodyOffset": [0, -0.32, 0],
+  "MagazineOffset": [0, 0.13, 0]
+}
