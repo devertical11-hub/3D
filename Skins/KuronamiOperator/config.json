@@ -10,7 +10,7 @@
   "forceRefresh": false,
   "boxes": {
     "Body": [2.6, 0.5, 0.35],
-    "Magazine": [0.6, 1.0, 0.35],
+    "Magazine": [0.6, 1.0, -0.28],
     "ReloadMagazine": [0.6, 1.0, 0.35]
   }
 }
