@@ -1,10 +1,16 @@
 {
-  "Name": "Kuronami Operator",
-  "Weapon": "Sniper",
-  "Scale": 3.5,
-  "Rotate": [0, 180, 0],
-  "Offset": [0, 0, 0.25],
-  "HideRest": true,
-  "BodyOffset": [0, -0.32, 0],
-  "MagazineOffset": [0, 0.13, 0]
+  "name": "Kuronami Operator",
+  "prefix": "KuronamiOperator",
+  "weapons": ["Assault Rifle"],
+  "scale": 3.5,
+  "meshScale": [1, 1, 1],
+  "rotate": [0, 180, 0],
+  "offset": [0, -0.45, 0],
+  "hideRest": true,
+  "forceRefresh": false,
+  "boxes": {
+    "Body": [2.6, 0.5, 0.35],
+    "Magazine": [0.6, 1.0, 0.35],
+    "ReloadMagazine": [0.6, 1.0, 0.35]
+  }
 }
